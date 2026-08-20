@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import Icon from '@/components/ui/icon';
 import EveningCalendar from '@/components/EveningCalendar';
+import MenuDetails from '@/components/MenuDetails';
+import { BANQUET_MENUS } from '@/data/banquetMenu';
 import { useBooking } from '@/hooks/use-booking';
 
 const DATES = [
@@ -36,9 +38,11 @@ const TIERS = [
 const Evenings = () => {
   const [activeDate, setActiveDate] = useState(DATES[0].id);
   const [activeTier, setActiveTier] = useState('Комфорт');
+  const [menuOpen, setMenuOpen] = useState(false);
   const { openBooking } = useBooking();
 
   const date = DATES.find((d) => d.id === activeDate) ?? DATES[0];
+  const tierMenu = BANQUET_MENUS.find((m) => m.id === activeTier) ?? BANQUET_MENUS[0];
 
   return (
     <section id="vechera" className="relative overflow-hidden border-t border-border/50 py-16 md:py-28">
@@ -121,7 +125,10 @@ const Evenings = () => {
               <button
                 key={tier.name}
                 type="button"
-                onClick={() => setActiveTier(tier.name)}
+                onClick={() => {
+                  setActiveTier(tier.name);
+                  setMenuOpen(true);
+                }}
                 className={`group relative flex flex-col items-start border p-5 sm:p-7 text-left transition-all duration-300 ${
                   active ? 'border-primary bg-card' : 'border-border bg-card/60 hover:border-primary/50'
                 }`}
@@ -137,9 +144,41 @@ const Evenings = () => {
                 </span>
                 <span className="mt-2 text-[0.75rem] text-muted-foreground">на человека</span>
                 <span className="mt-5 text-[0.8rem] leading-relaxed text-muted-foreground">{tier.note}</span>
+                <span
+                  className={`mt-5 inline-flex items-center gap-2 text-[0.7rem] uppercase tracking-[0.14em] transition-colors ${
+                    active ? 'text-primary' : 'text-muted-foreground group-hover:text-primary'
+                  }`}
+                >
+                  Смотреть меню
+                  <Icon name="ArrowDown" size={13} />
+                </span>
               </button>
             );
           })}
+        </div>
+
+        <div className="mt-6 border border-border bg-card/60">
+          <button
+            type="button"
+            onClick={() => setMenuOpen((v) => !v)}
+            className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition-colors hover:bg-primary/5 sm:px-7"
+          >
+            <span>
+              <span className="label-mono block">Банкетное меню</span>
+              <span className="mt-1.5 block font-head text-[1.05rem] font-light text-foreground">
+                Что входит в категорию «{activeTier}»
+              </span>
+            </span>
+            <span className={`text-primary transition-transform duration-300 ${menuOpen ? 'rotate-180' : ''}`}>
+              <Icon name="ChevronDown" size={20} />
+            </span>
+          </button>
+
+          {menuOpen && (
+            <div key={activeTier} className="animate-rise border-t border-border/70 px-5 py-7 sm:px-7">
+              <MenuDetails groups={tierMenu.groups} columns />
+            </div>
+          )}
         </div>
 
         <div className="mt-6 border border-border bg-card/50 p-6">
