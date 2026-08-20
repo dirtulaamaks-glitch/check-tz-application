@@ -14,6 +14,7 @@ const FORMATS = [
     title: 'Корпоратив под ключ',
     text: 'Ведущий, музыка, артисты, фотограф и полная координация вечера.',
     price: 'от 400 000 ₽',
+    priceNote: 'банкетное меню оплачивается отдельно',
     href: '#pod-kluch',
     icon: 'PartyPopper',
   },
@@ -53,6 +54,12 @@ const Formats = () => (
             </h3>
             <p className="mt-4 flex-1 text-[0.85rem] leading-relaxed text-muted-foreground">{f.text}</p>
             <span className="mt-7 font-head text-[1.3rem] font-light text-primary">{f.price}</span>
+            {f.priceNote && (
+              <span className="mt-3 inline-flex items-start gap-2 border border-primary/35 bg-primary/10 px-3 py-2 text-[0.7rem] leading-snug text-primary">
+                <Icon name="Info" size={13} className="mt-[1px] shrink-0" />
+                {f.priceNote}
+              </span>
+            )}
             <span className="mt-4 inline-flex items-center gap-2 text-[0.72rem] uppercase tracking-[0.16em] text-foreground transition-colors group-hover:text-primary">
               Подробнее
               <Icon name="ArrowRight" size={14} />
