@@ -6,14 +6,14 @@ const Contacts = () => {
   const { format, setFormat } = useBooking();
 
   return (
-    <section id="kontakty" className="relative overflow-hidden border-t border-border/50 py-20 md:py-28">
+    <section id="kontakty" className="relative overflow-hidden border-t border-border/50 py-16 md:py-28">
       <div className="stage-light pointer-events-none absolute inset-0" />
       <div className="halo-glow pointer-events-none absolute right-[-120px] top-1/4 h-[560px] w-[560px] animate-breathe rounded-full" />
 
-      <div className="relative z-10 mx-auto grid max-w-[1400px] gap-14 px-6 md:px-14 lg:grid-cols-[1fr_520px]">
+      <div className="relative z-10 mx-auto grid max-w-[1400px] gap-10 px-6 md:px-14 lg:grid-cols-[1fr_520px]">
         <div>
           <div className="eyebrow">Бронирование и организация</div>
-          <h2 className="mt-5 max-w-[14ch] font-head text-[2rem] font-extralight leading-[1.1] tracking-[-0.03em] sm:text-[2.6rem]">
+          <h2 className="mt-5 max-w-[14ch] font-head text-[1.7rem] font-extralight leading-[1.1] tracking-[-0.03em] sm:text-[2.6rem]">
             Давайте обсудим ваш праздник
           </h2>
           <p className="mt-6 max-w-[44ch] text-[0.9rem] leading-relaxed text-muted-foreground">
@@ -58,7 +58,7 @@ const Contacts = () => {
           </div>
         </div>
 
-        <div className="border border-border bg-card/70 p-7 sm:p-9">
+        <div className="border border-border bg-card/70 p-5 sm:p-9">
           <BookingForm format={format} onFormatChange={setFormat} />
         </div>
       </div>

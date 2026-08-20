@@ -28,12 +28,12 @@ const FORMATS = [
 ];
 
 const Formats = () => (
-  <section id="format" className="relative overflow-hidden border-t border-border/50 py-20 md:py-28">
+  <section id="format" className="relative overflow-hidden border-t border-border/50 py-16 md:py-28">
     <div className="stage-grid pointer-events-none absolute inset-0" />
 
     <div className="relative z-10 mx-auto max-w-[1400px] px-6 md:px-14">
       <div className="eyebrow">Выберите свой праздник</div>
-      <h2 className="mt-5 max-w-[20ch] font-head text-[2rem] font-extralight leading-[1.1] tracking-[-0.03em] sm:text-[2.6rem]">
+      <h2 className="mt-5 max-w-[20ch] font-head text-[1.7rem] font-extralight leading-[1.1] tracking-[-0.03em] sm:text-[2.6rem]">
         Три формата — один повод собраться вместе
       </h2>
 
@@ -42,7 +42,7 @@ const Formats = () => (
           <a
             key={f.title}
             href={f.href}
-            className="group relative flex flex-col border border-border bg-card/70 p-7 transition-colors duration-300 hover:border-primary/70"
+            className="group relative flex flex-col border border-border bg-card/70 p-5 sm:p-7 transition-colors duration-300 hover:border-primary/70"
           >
             <span className="absolute right-6 top-6 text-primary/60 transition-transform duration-300 group-hover:-translate-y-1">
               <Icon name={f.icon} size={22} />

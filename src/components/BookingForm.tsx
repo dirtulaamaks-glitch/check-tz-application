@@ -61,7 +61,7 @@ const BookingForm = ({ format, onFormatChange, compact }: Props) => {
   }
 
   const field =
-    'w-full border border-border bg-background/60 px-4 py-3 text-[0.88rem] text-foreground placeholder:text-muted-foreground/70 outline-none transition-colors focus:border-primary';
+    'w-full border border-border bg-background/60 px-4 py-3 text-[16px] sm:text-[0.88rem] text-foreground placeholder:text-muted-foreground/70 outline-none transition-colors focus:border-primary';
 
   return (
     <form onSubmit={submit} noValidate className="space-y-4 text-left">

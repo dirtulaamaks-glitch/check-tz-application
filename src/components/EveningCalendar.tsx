@@ -15,7 +15,7 @@ const EveningCalendar = ({ eventDays, activeDate, onSelect }: Props) => {
   const leadingBlanks = Array.from({ length: FIRST_DAY_OFFSET }, (_, i) => i);
 
   return (
-    <div className="border border-border bg-card/70 p-6 sm:p-7">
+    <div className="border border-border bg-card/70 p-4 sm:p-7">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
           <span className="text-primary">

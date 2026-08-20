@@ -177,17 +177,28 @@
   }
 
   .eyebrow {
-    @apply flex items-center gap-3.5 text-primary uppercase;
-    font-size: 0.74rem;
-    letter-spacing: 0.24em;
+    @apply flex items-center gap-2.5 text-primary uppercase sm:gap-3.5;
+    font-size: 0.62rem;
+    letter-spacing: 0.16em;
+  }
+  @media (min-width: 640px) {
+    .eyebrow {
+      font-size: 0.74rem;
+      letter-spacing: 0.24em;
+    }
   }
   .eyebrow::before {
     content: "";
     display: block;
-    width: 46px;
+    width: 26px;
     height: 1px;
     background: hsl(var(--primary));
     flex: none;
+  }
+  @media (min-width: 640px) {
+    .eyebrow::before {
+      width: 46px;
+    }
   }
 
   .label-mono {

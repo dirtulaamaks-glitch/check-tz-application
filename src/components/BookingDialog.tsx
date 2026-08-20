@@ -7,7 +7,7 @@ const BookingDialog = () => {
 
   return (
     <Dialog open={open} onOpenChange={(v) => (v ? null : closeBooking())}>
-      <DialogContent className="max-h-[92vh] overflow-y-auto border-border bg-card sm:max-w-[560px]">
+      <DialogContent className="max-h-[88svh] w-[calc(100vw-2rem)] overflow-y-auto border-border bg-card p-5 sm:max-w-[560px] sm:p-6">
         <DialogHeader>
           <DialogTitle className="font-head text-[1.5rem] font-light tracking-[-0.02em]">
             Заявка на праздник
