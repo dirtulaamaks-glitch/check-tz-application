@@ -2,6 +2,7 @@ import Icon from '@/components/ui/icon';
 
 const WEEKDAYS = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
 const DAYS_IN_DECEMBER = 31;
+const FIRST_DAY_OFFSET = 1;
 
 type Props = {
   eventDays: string[];
@@ -11,6 +12,7 @@ type Props = {
 
 const EveningCalendar = ({ eventDays, activeDate, onSelect }: Props) => {
   const days = Array.from({ length: DAYS_IN_DECEMBER }, (_, i) => i + 1);
+  const leadingBlanks = Array.from({ length: FIRST_DAY_OFFSET }, (_, i) => i);
 
   return (
     <div className="border border-border bg-card/70 p-6 sm:p-7">
@@ -29,6 +31,10 @@ const EveningCalendar = ({ eventDays, activeDate, onSelect }: Props) => {
           <span key={w} className="pb-2 text-[0.62rem] uppercase tracking-[0.14em] text-muted-foreground">
             {w}
           </span>
+        ))}
+
+        {leadingBlanks.map((i) => (
+          <span key={`blank-${i}`} className="aspect-square" />
         ))}
 
         {days.map((day) => {

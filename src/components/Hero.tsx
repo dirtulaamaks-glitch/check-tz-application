@@ -1,8 +1,8 @@
 import { useBooking } from '@/hooks/use-booking';
 
 const DATES = [
-  { d: '19 декабря', t: 'пятница', accent: false },
-  { d: '25 декабря', t: 'четверг', accent: false },
+  { d: '19 декабря', t: 'суббота', accent: false },
+  { d: '25 декабря', t: 'пятница', accent: false },
   { d: '18:00—00:00', t: 'сбор гостей', accent: true },
 ];
 
