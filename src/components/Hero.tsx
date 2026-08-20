@@ -10,7 +10,7 @@ const Hero = () => {
   const { openBooking } = useBooking();
 
   return (
-    <section id="hero" className="relative flex min-h-[100svh] flex-col overflow-hidden pt-24 md:pt-28">
+    <section id="hero" className="relative flex min-h-[100svh] flex-col overflow-hidden pt-10 md:pt-14">
       <div className="stage-light pointer-events-none absolute inset-0" />
       <div className="stage-grid pointer-events-none absolute inset-0" />
       <div className="halo-glow pointer-events-none absolute right-[-70px] top-1/2 h-[640px] w-[640px] -translate-y-1/2 animate-breathe rounded-full" />

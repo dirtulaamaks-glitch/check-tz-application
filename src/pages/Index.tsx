@@ -1,4 +1,3 @@
-import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Formats from '@/components/Formats';
 import Evenings from '@/components/Evenings';
@@ -12,7 +11,6 @@ import { BookingProvider } from '@/hooks/use-booking';
 const Index = () => (
   <BookingProvider>
     <div className="min-h-screen bg-background">
-      <Header />
       <main>
         <Hero />
         <Formats />
