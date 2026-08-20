@@ -83,7 +83,12 @@ const Evenings = () => {
           </div>
 
           <div className="space-y-5">
-          <EveningCalendar eventDays={DATES.map((d) => d.id)} activeDate={activeDate} onSelect={setActiveDate} />
+          <EveningCalendar
+            eventDays={DATES.map((d) => d.id)}
+            activeDate={activeDate}
+            onSelect={setActiveDate}
+            onFreeSelect={(day) => openBooking(`Корпоратив ${day} декабря`)}
+          />
 
           <div className="relative h-[200px] overflow-hidden rounded-[2px] border border-primary/30 bg-card sm:h-[240px] lg:h-[280px]">
             <img
