@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Icon from '@/components/ui/icon';
+import EveningCalendar from '@/components/EveningCalendar';
 import { useBooking } from '@/hooks/use-booking';
 
 const DATES = [
@@ -77,7 +78,10 @@ const Evenings = () => {
             </p>
           </div>
 
-          <div className="relative h-[320px] overflow-hidden rounded-[2px] border border-primary/30 bg-card lg:h-[380px]">
+          <div className="space-y-5">
+          <EveningCalendar eventDays={DATES.map((d) => d.id)} activeDate={activeDate} onSelect={setActiveDate} />
+
+          <div className="relative h-[240px] overflow-hidden rounded-[2px] border border-primary/30 bg-card lg:h-[280px]">
             <img
               src="https://cdn.poehali.dev/projects/3ad2f5f6-04c6-4f47-918a-c92474f8c793/files/b3e0e8a0-6d8e-4837-9551-199fbba01203.jpg"
               alt="Предновогодний вечер в АМАКС Отель Тула"
@@ -90,6 +94,7 @@ const Evenings = () => {
                 Музыка · банкет · шоу · подарки
               </p>
             </div>
+          </div>
           </div>
         </div>
 
