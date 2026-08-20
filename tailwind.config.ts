@@ -18,6 +18,11 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				head: ['"IBM Plex Sans"', 'sans-serif'],
+				body: ['"IBM Plex Mono"', 'monospace'],
+				sans: ['"IBM Plex Sans"', 'sans-serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -84,11 +89,21 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				rise: {
+					from: { opacity: '0', transform: 'translateY(18px)' },
+					to: { opacity: '1', transform: 'none' }
+				},
+				breathe: {
+					'0%, 100%': { opacity: '0.75' },
+					'50%': { opacity: '1' }
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				rise: 'rise 0.9s cubic-bezier(.2,.7,.3,1) both',
+				breathe: 'breathe 9s ease-in-out infinite'
 			}
 		}
 	},

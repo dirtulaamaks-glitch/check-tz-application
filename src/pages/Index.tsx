@@ -1,17 +1,32 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Header from '@/components/Header';
+import Hero from '@/components/Hero';
+import Formats from '@/components/Formats';
+import Evenings from '@/components/Evenings';
+import TurnKey from '@/components/TurnKey';
+import OwnScenario from '@/components/OwnScenario';
+import Faq from '@/components/Faq';
+import Contacts from '@/components/Contacts';
+import Footer from '@/components/Footer';
+import BookingDialog from '@/components/BookingDialog';
+import { BookingProvider } from '@/hooks/use-booking';
 
-const Index = () => {
-  return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4 color-black text-black">Добро пожаловать!</h1>
-        <p className="text-xl text-gray-600">тут будет отображаться ваш проект</p>
-      </div>
-      <span className="absolute bottom-8 left-1/2 -translate-x-1/2 inline-block bg-[#FF6637] text-white text-sm px-4 py-2 rounded-full whitespace-nowrap">
-        Подождите 5 минут, Юра создает первую версию проекта с нуля
-      </span>
+const Index = () => (
+  <BookingProvider>
+    <div className="min-h-screen bg-background">
+      <Header />
+      <main>
+        <Hero />
+        <Formats />
+        <Evenings />
+        <TurnKey />
+        <OwnScenario />
+        <Faq />
+        <Contacts />
+      </main>
+      <Footer />
+      <BookingDialog />
     </div>
-  );
-};
+  </BookingProvider>
+);
 
 export default Index;
