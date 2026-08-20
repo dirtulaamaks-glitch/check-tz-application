@@ -59,9 +59,9 @@ const Hero = () => {
 
         <div className="relative h-[280px] animate-rise overflow-hidden border border-primary/45 bg-card [animation-delay:.15s] [border-radius:160px_160px_2px_2px] sm:h-[380px] sm:[border-radius:243px_243px_2px_2px] lg:h-[520px]">
           <img
-            src="https://cdn.poehali.dev/projects/3ad2f5f6-04c6-4f47-918a-c92474f8c793/files/3e0c4490-2173-405f-9f91-ca3a3e6b6ec1.jpg"
-            alt="Праздничная сервировка банкетного зала АМАКС Отель Тула"
-            className="h-full w-full object-cover [object-position:52%_60%]"
+            src="/hero-banquet.jpg"
+            alt="Гости поднимают бокалы на празднике в АМАКС Отель Тула"
+            className="h-full w-full object-cover [object-position:50%_45%]"
           />
           <div className="portal-veil pointer-events-none absolute inset-0" />
           <div className="absolute inset-x-5 bottom-5 z-10 flex flex-wrap justify-between gap-2 text-[0.58rem] uppercase tracking-[0.14em] text-muted-foreground sm:inset-x-8 sm:bottom-7 sm:text-[0.65rem] sm:tracking-[0.2em]">

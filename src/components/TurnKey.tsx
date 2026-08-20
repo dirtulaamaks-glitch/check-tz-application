@@ -23,9 +23,9 @@ const TurnKey = () => {
       <div className="relative z-10 mx-auto grid max-w-[1400px] items-center gap-10 px-6 md:px-14 lg:grid-cols-[440px_1fr]">
         <div className="relative order-2 h-[260px] overflow-hidden border border-primary/30 bg-card sm:h-[360px] lg:order-1 lg:h-[520px]">
           <img
-            src="https://cdn.poehali.dev/projects/3ad2f5f6-04c6-4f47-918a-c92474f8c793/files/efccd684-9647-4638-ab45-2a973988fa50.jpg"
-            alt="Корпоратив под ключ в АМАКС Отель Тула"
-            className="h-full w-full object-cover"
+            src="/turnkey-hall.jpg"
+            alt="Корпоратив под ключ в банкетном зале АМАКС Отель Тула"
+            className="h-full w-full object-cover [object-position:55%_50%]"
           />
           <div className="portal-veil pointer-events-none absolute inset-0" />
         </div>
