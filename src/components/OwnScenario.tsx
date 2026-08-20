@@ -1,11 +1,6 @@
 import Icon from '@/components/ui/icon';
+import BanquetMenu from '@/components/BanquetMenu';
 import { useBooking } from '@/hooks/use-booking';
-
-const MENU = [
-  { name: 'Стандарт', price: '5 300 ₽ / чел.' },
-  { name: 'Комфорт', price: '5 800 ₽ / чел.' },
-  { name: 'Премиум', price: '6 300 ₽ / чел.' },
-];
 
 const STEPS = [
   { icon: 'DoorOpen', title: 'Отдельный банкетный зал', text: 'Закрытая площадка только для вашей компании.' },
@@ -20,7 +15,7 @@ const OwnScenario = () => {
     <section id="scenariy" className="relative overflow-hidden border-t border-border/50 py-16 md:py-28">
       <div className="stage-light pointer-events-none absolute inset-0 opacity-60" />
 
-      <div className="relative z-10 mx-auto grid max-w-[1400px] items-start gap-10 px-6 md:px-14 lg:grid-cols-[1fr_420px]">
+      <div className="relative z-10 mx-auto grid max-w-[1400px] items-start gap-10 px-6 md:px-14 lg:grid-cols-[1fr_440px]">
         <div>
           <div className="eyebrow">Ваш праздник — ваши правила</div>
           <h2 className="mt-5 max-w-[16ch] font-head text-[1.7rem] font-extralight leading-[1.1] tracking-[-0.03em] sm:text-[2.6rem]">
@@ -53,21 +48,7 @@ const OwnScenario = () => {
           </button>
         </div>
 
-        <div className="border border-border bg-card/70 p-5 sm:p-7">
-          <span className="label-mono">Банкетное меню</span>
-          <div className="mt-6 divide-y divide-border/70">
-            {MENU.map((m) => (
-              <div key={m.name} className="flex items-center justify-between py-4">
-                <span className="text-[0.9rem] text-foreground">{m.name}</span>
-                <span className="font-head text-[1rem] font-light text-primary">{m.price}</span>
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 text-[0.75rem] leading-relaxed text-muted-foreground">
-            Напитки можно принести с собой — пробковый сбор не взимается. Итоговая смета зависит от количества гостей и
-            выбранного меню.
-          </p>
-        </div>
+        <BanquetMenu />
       </div>
     </section>
   );
