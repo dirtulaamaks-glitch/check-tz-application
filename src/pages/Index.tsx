@@ -6,7 +6,6 @@ import TurnKey from '@/components/TurnKey';
 import OwnScenario from '@/components/OwnScenario';
 import Faq from '@/components/Faq';
 import Contacts from '@/components/Contacts';
-import Footer from '@/components/Footer';
 import BookingDialog from '@/components/BookingDialog';
 import { BookingProvider } from '@/hooks/use-booking';
 
@@ -23,7 +22,6 @@ const Index = () => (
         <Faq />
         <Contacts />
       </main>
-      <Footer />
       <BookingDialog />
     </div>
   </BookingProvider>
